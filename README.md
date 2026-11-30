@@ -1,5 +1,5 @@
 # cmpinf0401-best-pittsburgh-neighborhood---team-5
-The best neighborhood in Pittsburgh
+The best neighborhood in Pittsburgh based on friction between city and culture.
 # The Best Neighborhood in Pittsburgh
 
 **Overview:** A data-driven analysis using Western Pennsylvania Regional Data Center (WPRDC) datasets and Python/Pandas to determine the best neighborhood in Pittsburgh based on a combined group metric.
