@@ -14,7 +14,7 @@ The best neighborhood in Pittsburgh
 | Name | Pitt Email | Individual Notebook | Sub-Metric |
 
 | **Eni Turton** | ent59@pitt.edu | `eni_analysis.ipynb` | *[Insert Sub-Metric]* |
-| **Finn Petzinger** (he/him) | ftp4@pitt.edu | `finn_analysis.ipynb` | *[Insert Sub-Metric]* |
+| **Finn Petzinger** (he/him) | ftp4@pitt.edu | `FishFry.ipynb` | *[Cultural Significance]* |
 | **Elijah Thomas** | elt189@pitt.edu | `elijah_analysis.ipynb` | *[Insert Sub-Metric]* |
 
 * **Final Combined Report Notebook:** `final_report.ipynb`
@@ -22,7 +22,7 @@ The best neighborhood in Pittsburgh
 ---
 
 ## Datasets Used
-1. [Crime Rate](https://data.wprdc.org/dataset/monthly-criminal-activity-dashboard/resource/bd41992a-987a-4cca-8798-fbe1cd946b07 ): This dataset measures reported criminal offenses by neighborhood, contributing to our metric by assessing personal safety and public security risks across the city.
-2. **[Condemned Properties](https://data.wprdc.org/dataset/condemned-properties/resource/0a963f26-eb4b-4325-bbbc-3ddf6a871410 
-): This dataset measures structures officially deemed unsafe, uninhabitable, or structurally unsound by the city, contributing to our metric by capturing severe physical blight and long-term housing instability.
+1. [Urban Canopy Data](https://data.wprdc.org/dataset/city-trees ): This dataset measures the total street trees within the different neighborhoods of Pittsburgh, which contributes to a better overall cultural identity and signifies ecological health.
+2. **[Fish Fry Locations](https://data.wprdc.org/dataset/pittsburgh-fish-fry-map 
+): This dataset measures the locations of fish fries being held all across Pittsburgh over a given year, and I compiled the last 4 years to give a fuller picture of the recent cultural activity in the different neighborhoods of Pittsburgh.
 3. **[311 Data](https://data.wprdc.org/datastore/dump/5202679a-d243-402e-b82a-63189995a942): This dataset measures non-emergency municipal service requests (such as potholes, illegal dumping, and broken streetlights) across Pittsburgh neighborhoods, contributing to our metric by quantifying day-to-day infrastructure neglect and neighborhood upkeep.
