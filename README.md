@@ -17,7 +17,7 @@ The best neighborhood in Pittsburgh
 | **Finn Petzinger** (he/him) | ftp4@pitt.edu | `FishFry.ipynb` | *[Cultural Significance]* |
 | **Elijah Thomas** | elt189@pitt.edu | `urban_canopy_.ipynb` | *[Ecological Health]* |
 
-* **Final Combined Report Notebook:** `final_report.ipynb`
+* **Final Combined Report Notebook:** `Final_Report.ipynb`
 
 ---
 
