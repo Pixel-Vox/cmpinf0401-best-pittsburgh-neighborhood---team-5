@@ -17,7 +17,7 @@ The best neighborhood in Pittsburgh based on friction between city and culture.
 | **Finn Petzinger** (he/him) | ftp4@pitt.edu | `FishFryFinal.ipynb` | *[Cultural Significance]* |
 | **Elijah Thomas** | elt189@pitt.edu | `urban_canopy_.ipynb` | *[Ecological Health]* |
 
-* **Final Combined Report Notebook:** `Final_Report.ipynb`
+* **Final Combined Report Notebook:** `FinalProjectSubmission.ipynb`
 
 ---
 
