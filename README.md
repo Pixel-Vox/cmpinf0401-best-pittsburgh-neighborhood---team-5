@@ -14,7 +14,7 @@ The best neighborhood in Pittsburgh
 | Name | Pitt Email | Individual Notebook | Sub-Metric |
 
 | **Eni Turton** | ent59@pitt.edu | `311.ipynb` | *[Neighborhood Maintenance]* |
-| **Finn Petzinger** (he/him) | ftp4@pitt.edu | `FishFry.ipynb` | *[Cultural Significance]* |
+| **Finn Petzinger** (he/him) | ftp4@pitt.edu | `FishFryFinal.ipynb` | *[Cultural Significance]* |
 | **Elijah Thomas** | elt189@pitt.edu | `urban_canopy_.ipynb` | *[Ecological Health]* |
 
 * **Final Combined Report Notebook:** `Final_Report.ipynb`
